@@ -1,5 +1,7 @@
 Project Title: iBeacon Voice Navigation app for blind people
+
 Problem: Movement of blind people within particular location
+
 Solution: Navigation app with voice alerts by using ibeacon technology
 
 We have*  defined the following features list
