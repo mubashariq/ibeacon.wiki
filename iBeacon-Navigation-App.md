@@ -4,7 +4,7 @@ Problem: Movement of blind people within particular location
 
 Solution: Navigation app with voice alerts by using ibeacon technology
 
-We have*  defined the following features list
+We have defined the following features list
 * Add building map or particular areas information into ibeacon device
 * Navigation system
 * To find shortest route during movement from one place to another
