@@ -11,7 +11,6 @@ We have defined the following features list
 * Will generate voice message based on navigation system response
 * Warning voice message when user is moving out of range or taking a wrong turn etc
 * Get real time information and manipulate to get correct knowledge about surroundings and respond with only meaningful output at that time/location
-* Google map integration with ibeacon to implement in most crowded locations like bus stations or moving from one crowded location to another one
 * Information regarding ibeacon covered areas
 
 List of future tasks to implement for everyone, step towards universal app.
