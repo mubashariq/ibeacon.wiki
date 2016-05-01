@@ -1,5 +1,5 @@
-iBeacon – Voice Navigation App
-Posted on February 10, 2016 by Mubashar Iqbal
+
+
 **Project Title:** iBeacon for blind people
 
 **Problem:** Movement of blind people within particular location
