@@ -33,7 +33,7 @@
 1. Will also sell this app to private organizations like offices, schools, markets, shopping malls etc
 1. Will integrate voice ads from interested companies or related to specific product for blind people(we will move to generic ads when we move to universal app)
 
-Roles & Responsibilities
+
 **Contact Details, Roles and Responsibilities**
 
 Mubashar Iqbal
