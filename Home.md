@@ -57,6 +57,7 @@ Programmer & Tester
 Program to build first prototype and testing
 
 **Limitations**
+
 1. Expensive, We don’t know blind people will use this or not, because it will cost expensive.
 
 2. Hard to implement in all public areas.
