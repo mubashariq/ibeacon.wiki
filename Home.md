@@ -2,9 +2,9 @@
 
 **Project Title:** iBeacon for blind people
 
-**Problem:** Movement of blind people within particular location
+**Problem:** The challenges blind people encounter when trying to navigate within particular locations.
 
-**Solution:** Navigation app with voice alerts by using ibeacon technology
+**Solution:** Navigation app with voice messages by using ibeacon technology
 
 **We have defined the following features list**
 
