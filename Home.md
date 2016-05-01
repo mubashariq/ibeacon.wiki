@@ -7,6 +7,7 @@
 **Solution:** Navigation app with voice alerts by using ibeacon technology
 
 **We have defined the following features list**
+
 1. Add building map or particular areas information into ibeacon device
 
 2. Navigation system
