@@ -8,13 +8,20 @@ Posted on February 10, 2016 by Mubashar Iqbal
 
 **We have defined the following features list**
 1. Add building map or particular areas information into ibeacon device
-1. Navigation system
-1. To find shortest route during movement from one place to another
-1. Will generate voice message based on navigation system response
-1. Warning voice message when user is moving out of range or taking a wrong turn etc
-1. Get real time information and manipulate to get correct knowledge about surroundings and respond with only meaningful output at that time/location
-1. Google map integration with ibeacon to implement in most crowded locations like bus stations or moving from one crowded location to another one
-1. Information regarding iBeacon covered areas
+
+2. Navigation system
+
+3. To find shortest route during movement from one place to another
+
+4. Will generate voice message based on navigation system response
+
+5. Warning voice message when user is moving out of range or taking a wrong turn etc
+
+6. Get real time information and manipulate to get correct knowledge about surroundings and respond with only meaningful output at that time/location
+
+7. Google map integration with ibeacon to implement in most crowded locations like bus stations or moving from one crowded location to another one
+
+8. Information regarding iBeacon covered areas
 
 **List of future tasks to implement for everyone, step towards universal app.**
 
@@ -50,7 +57,10 @@ Programmer & Tester
 Program to build first prototype and testing
 
 **Limitations**
-Expensive, We don’t know blind people will use this or not, because it will cost expensive.
-Hard to implement in all public areas.
-Hard to test or need more time for testing & building this app with real blind users/testers.
-Violating privacy in certain conditions.
+1. Expensive, We don’t know blind people will use this or not, because it will cost expensive.
+
+2. Hard to implement in all public areas.
+
+3. Hard to test or need more time for testing & building this app with real blind users/testers.
+
+4. Violating privacy in certain conditions.
